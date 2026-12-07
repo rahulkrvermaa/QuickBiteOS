@@ -1,6 +1,7 @@
 import React from 'react'
 import { BrowserRouter } from 'react-router-dom'
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query'
+import { SpeedInsights } from '@vercel/speed-insights/react'
 import { AppRoutes } from './app/routes'
 import { AuthProvider } from './features/auth/auth-context'
 
@@ -19,6 +20,7 @@ export const App: React.FC = () => {
       <BrowserRouter>
         <AuthProvider>
           <AppRoutes />
+          <SpeedInsights />
         </AuthProvider>
       </BrowserRouter>
     </QueryClientProvider>
